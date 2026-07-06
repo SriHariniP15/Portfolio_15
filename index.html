@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sriharini Peddagolla | AI & Data Science Portfolio</title>
+    <meta name="description" content="Portfolio of Sriharini Peddagolla, an Artificial Intelligence and Data Science undergraduate at CBIT with experience building AI-powered applications and full-stack systems.">
+    <meta name="keywords" content="Sriharini Peddagolla, AI, Data Science, Portfolio, React, Python, Machine Learning, CBIT, Full Stack Developer">
+    <meta name="author" content="Sriharini Peddagolla">
+    
+    <!-- Open Graph tags for social media -->
+    <meta property="og:title" content="Sriharini Peddagolla | AI & Data Science Portfolio">
+    <meta property="og:description" content="AI & Data Science undergraduate at CBIT building interactive AI-powered full-stack systems.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Core CSS stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glowing Background Ambient Effects -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Sriharini<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#sandbox" class="nav-link">Projects Sandbox</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-sm btn-outline">Hire Me</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-in">
+                    <span class="badge-dot"></span> Open for Opportunities
+                </div>
+                <h1 class="hero-title animate-slide-up">
+                    Hi, I'm <span class="gradient-text">Sriharini Peddagolla</span>
+                </h1>
+                <h2 class="hero-subtitle animate-slide-up delay-100">
+                    I am an <span class="typewriter-text" id="typewriter"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-description animate-slide-up delay-200">
+                    Artificial Intelligence & Data Science undergraduate at CBIT with a passion for building AI-powered applications, machine learning systems, and full-stack web solutions.
+                </p>
+                <div class="hero-actions animate-slide-up delay-300">
+                    <a href="#sandbox" class="btn btn-primary">Try My Projects</a>
+                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                </div>
+                
+                <!-- Social Links Grid -->
+                <div class="social-links-grid animate-fade-in delay-400">
+                    <a href="mailto:psriharini61@gmail.com" class="social-card" target="_blank" rel="noopener">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://linkedin.com" class="social-card" target="_blank" rel="noopener">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com" class="social-card" target="_blank" rel="noopener">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://leetcode.com" class="social-card" target="_blank" rel="noopener">
+                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        <span>LeetCode</span>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Brief Intro</span>
+                    <h2 class="title">About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-info">
+                        <p class="lead-text">
+                            I build smart solutions combining web architectures with modern machine learning engines.
+                        </p>
+                        <p class="body-text">
+                            Currently pursuing my **B.E. in Artificial Intelligence & Data Science** at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad. My focus lies at the intersection of AI modeling and robust full-stack development, bringing predictive ML models to life in interactive, user-facing applications.
+                        </p>
+                        <p class="body-text">
+                            I have built end-to-end applications integrating Natural Language Processing, Large Language Models (LLMs), gradient boosting algorithms (XGBoost), and cloud/database backends. I thrive on solving algorithmic puzzles and building tools that automate manual processes and optimize user workflows.
+                        </p>
+                        
+                        <!-- Quick Stats -->
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-number">8.21</span>
+                                <span class="stat-label">CBIT CGPA</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Major Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">150+</span>
+                                <span class="stat-label">LeetCode Solved</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">4+</span>
+                                <span class="stat-label">AI Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="education-card-wrapper">
+                        <h3 class="education-title">Education Journey</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">Expected May 2027</span>
+                                    <h4>B.E. in Artificial Intelligence & Data Science</h4>
+                                    <p class="institution">Chaitanya Bharathi Institute of Technology (CBIT)</p>
+                                    <p class="location">Hyderabad, India &bull; CGPA: 8.21/10</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">June 2023</span>
+                                    <h4>Intermediate (Class XII)</h4>
+                                    <p class="institution">Narayana Junior College</p>
+                                    <p class="location">Hyderabad, India &bull; Percentage: 92.1%</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <span class="timeline-date">March 2021</span>
+                                    <h4>High School (Class X)</h4>
+                                    <p class="institution">Sri Chaitanya Techno Curriculum School</p>
+                                    <p class="location">Hyderabad, India &bull; GPA: 10/10</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">My Stack</span>
+                    <h2 class="title">Technical Expertise</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skills-card">
+                        <div class="skills-card-glow glow-blue"></div>
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        </div>
+                        <h3>Programming Languages</h3>
+                        <ul class="skills-list">
+                            <li><span>Java</span> <span class="skill-level">Proficient</span></li>
+                            <li><span>Python</span> <span class="skill-level">Advanced</span></li>
+                            <li><span>SQL</span> <span class="skill-level">Intermediate</span></li>
+                            <li><span>JavaScript</span> <span class="skill-level">Advanced</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Machine Learning & AI -->
+                    <div class="skills-card">
+                        <div class="skills-card-glow glow-purple"></div>
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                        </div>
+                        <h3>Machine Learning & AI</h3>
+                        <ul class="skills-list">
+                            <li><span>Scikit-Learn</span></li>
+                            <li><span>XGBoost</span></li>
+                            <li><span>LLMs & Agentic AI</span></li>
+                            <li><span>NLP (Natural Language)</span></li>
+                            <li><span>Pandas & NumPy</span></li>
+                            <li><span>Matplotlib & Seaborn</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skills-card">
+                        <div class="skills-card-glow glow-cyan"></div>
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <ul class="skills-list">
+                            <li><span>React.js</span></li>
+                            <li><span>Node.js & Express.js</span></li>
+                            <li><span>FastAPI (Python)</span></li>
+                            <li><span>HTML5 & CSS3</span></li>
+                            <li><span>REST APIs</span></li>
+                            <li><span>DBMS Systems</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Databases & Tools -->
+                    <div class="skills-card">
+                        <div class="skills-card-glow glow-green"></div>
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg>
+                        </div>
+                        <h3>Databases & Cloud</h3>
+                        <ul class="skills-list">
+                            <li><span>MongoDB</span></li>
+                            <li><span>MySQL & SQLite</span></li>
+                            <li><span>Apache Spark</span></li>
+                            <li><span>Hive & Pig</span></li>
+                            <li><span>Cloud Computing</span></li>
+                            <li><span>Git / GitHub</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Sandbox (WOW Feature) -->
+        <section id="sandbox" class="sandbox-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Interactive Sandbox</span>
+                    <h2 class="title">Run My Projects Live</h2>
+                    <p class="description">Instead of just reading descriptions, configure and run simulations of my models and AI workflows right here in your browser.</p>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- Sandbox Container -->
+                <div class="sandbox-container">
+                    <!-- Sidebar Controls -->
+                    <div class="sandbox-tabs">
+                        <button class="sandbox-tab active" data-project="fact-verifier">
+                            <span class="tab-number">01</span>
+                            <div class="tab-meta">
+                                <h4>YouTube Fact Verifier</h4>
+                                <p>Gemini AI & Google Fact Check</p>
+                            </div>
+                        </button>
+                        <button class="sandbox-tab" data-project="sevasetu">
+                            <span class="tab-number">02</span>
+                            <div class="tab-meta">
+                                <h4>SevaSetu Grievance AI</h4>
+                                <p>LLM Categorization & Routing</p>
+                            </div>
+                        </button>
+                        <button class="sandbox-tab" data-project="lifelens">
+                            <span class="tab-number">03</span>
+                            <div class="tab-meta">
+                                <h4>LifeLens Event Predictor</h4>
+                                <p>XGBoost & SHAP Explainability</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- Sandbox Display Pane -->
+                    <div class="sandbox-pane">
+                        
+                        <!-- Panel 1: Fact Verifier -->
+                        <div class="sandbox-panel active" id-panel="fact-verifier">
+                            <div class="panel-header">
+                                <h3>AI Powered YouTube Fact Verification System</h3>
+                                <div class="project-tags">
+                                    <span>React.js</span>
+                                    <span>Express.js</span>
+                                    <span>Gemini AI</span>
+                                    <span>REST API</span>
+                                </div>
+                            </div>
+                            <div class="panel-layout">
+                                <div class="panel-controls">
+                                    <label class="control-label" for="yt-url">Enter YouTube URL or Select Sample</label>
+                                    <div class="sample-buttons">
+                                        <button class="sample-btn" data-url="https://www.youtube.com/watch?v=ApolloMoonLandingFacts">Apollo Moon Landing Claims</button>
+                                        <button class="sample-btn" data-url="https://www.youtube.com/watch?v=ClimateChangeMyths">Climate Change Debunk</button>
+                                    </div>
+                                    <div class="input-group">
+                                        <input type="text" id="yt-url" class="control-input" placeholder="https://youtube.com/watch?v=...">
+                                        <button class="btn btn-primary" id="run-fact-check">Verify Claims</button>
+                                    </div>
+                                    
+                                    <div class="model-stats">
+                                        <div class="stat-badge">
+                                            <span>Manual Effort Saved</span>
+                                            <strong>&gt; 80%</strong>
+                                        </div>
+                                        <div class="stat-badge">
+                                            <span>Model Engine</span>
+                                            <strong>Gemini Pro</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="panel-output">
+                                    <div class="output-console-wrapper">
+                                        <div class="console-header">
+                                            <span class="console-title">Execution Console</span>
+                                            <div class="console-dots"><span></span><span></span><span></span></div>
+                                        </div>
+                                        <div class="console-body" id="fact-verifier-console">
+                                            <div class="console-line text-muted">// Click "Verify Claims" above to run the AI fact checker pipeline...</div>
+                                        </div>
+                                    </div>
+                                    <div class="output-visual" id="fact-verifier-visual">
+                                        <!-- Interactive Report cards populate here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: SevaSetu -->
+                        <div class="sandbox-panel" id-panel="sevasetu">
+                            <div class="panel-header">
+                                <h3>SevaSetu – Agentic Public Grievance Intelligence System</h3>
+                                <div class="project-tags">
+                                    <span>Node.js</span>
+                                    <span>MongoDB</span>
+                                    <span>LLMs</span>
+                                    <span>Priority Scoring</span>
+                                </div>
+                            </div>
+                            <div class="panel-layout">
+                                <div class="panel-controls">
+                                    <label class="control-label" for="grievance-text">Write a Public Grievance (Citizen Complaint)</label>
+                                    <div class="sample-buttons">
+                                        <button class="sample-btn" data-text="There is a massive water pipeline breakage on Main Road near CBIT. Water is flooding the street and creating traffic chaos.">Water Pipe Flooding</button>
+                                        <button class="sample-btn" data-text="The streetlights in Gandhi Nagar block C have been dysfunctional for three weeks. It makes the neighborhood unsafe at night.">Streetlight Outage</button>
+                                        <button class="sample-btn" data-text="Garbage collection trucks haven't arrived in Sector 4 for 10 days. The heaps are decomposing, causing bad odor and attracting stray animals.">Garbage Heaps</button>
+                                    </div>
+                                    <textarea id="grievance-text" class="control-textarea" placeholder="Type complaint here (e.g. Broken streetlight, water overflow, trash accumulation...)"></textarea>
+                                    <button class="btn btn-primary" id="run-sevasetu">Classify & Route Grievance</button>
+                                </div>
+                                <div class="panel-output">
+                                    <div class="output-console-wrapper">
+                                        <div class="console-header">
+                                            <span class="console-title">Grievance Router Dashboard</span>
+                                            <div class="console-dots"><span></span><span></span><span></span></div>
+                                        </div>
+                                        <div class="console-body" id="sevasetu-console">
+                                            <div class="console-line text-muted">// Write a complaint and click route to trigger routing network...</div>
+                                        </div>
+                                    </div>
+                                    <div class="output-visual" id="sevasetu-visual">
+                                        <!-- Routing flowchart / animation will display here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 3: LifeLens -->
+                        <div class="sandbox-panel" id-panel="lifelens">
+                            <div class="panel-header">
+                                <h3>LifeLens – Customer Life Event Prediction System</h3>
+                                <div class="project-tags">
+                                    <span>XGBoost</span>
+                                    <span>Python FastAPI</span>
+                                    <span>SHAP</span>
+                                    <span>Feature Engineering</span>
+                                </div>
+                            </div>
+                            <div class="panel-layout">
+                                <div class="panel-controls">
+                                    <h4 class="slider-group-title">Adjust Customer Transaction Behavior</h4>
+                                    
+                                    <div class="slider-item">
+                                        <div class="slider-meta">
+                                            <label for="spend-supermarket">Supermarket Spend (Monthly)</label>
+                                            <span id-val="spend-supermarket">$250</span>
+                                        </div>
+                                        <input type="range" id="spend-supermarket" min="50" max="1000" step="50" value="250" class="control-slider">
+                                    </div>
+
+                                    <div class="slider-item">
+                                        <div class="slider-meta">
+                                            <label for="flight-bookings">Airline/Flight Bookings (Yearly)</label>
+                                            <span id-val="flight-bookings">2 bookings</span>
+                                        </div>
+                                        <input type="range" id="flight-bookings" min="0" max="12" step="1" value="2" class="control-slider">
+                                    </div>
+
+                                    <div class="slider-item">
+                                        <div class="slider-meta">
+                                            <label for="furniture-purchases">Furniture & Home Decor Spend</label>
+                                            <span id-val="furniture-purchases">$100</span>
+                                        </div>
+                                        <input type="range" id="furniture-purchases" min="0" max="2500" step="100" value="100" class="control-slider">
+                                    </div>
+
+                                    <div class="slider-item">
+                                        <div class="slider-meta">
+                                            <label for="customer-age">Customer Age</label>
+                                            <span id-val="customer-age">28 years</span>
+                                        </div>
+                                        <input type="range" id="customer-age" min="18" max="75" step="1" value="28" class="control-slider">
+                                    </div>
+
+                                    <button class="btn btn-primary btn-block" id="run-lifelens">Predict Life Events</button>
+                                </div>
+                                <div class="panel-output">
+                                    <div class="output-console-wrapper">
+                                        <div class="console-header">
+                                            <span class="console-title">XGBoost Engine Predictions</span>
+                                            <div class="console-dots"><span></span><span></span><span></span></div>
+                                        </div>
+                                        <div class="console-body" id="lifelens-console">
+                                            <div class="console-line text-muted">// Run the model to predict event probabilities...</div>
+                                        </div>
+                                    </div>
+                                    <div class="output-visual" id="lifelens-visual">
+                                        <!-- SHAP plot & outcome probabilities display here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Certifications Timeline -->
+        <section id="experience" class="experience-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">History</span>
+                    <h2 class="title">Experience & Certifications</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="exp-cert-grid">
+                    <!-- Left: Internships & Leadership -->
+                    <div class="exp-column">
+                        <h3 class="col-title">Professional Experience</h3>
+                        
+                        <div class="exp-card">
+                            <div class="exp-header">
+                                <span class="exp-duration">Sep 2024 – Nov 2024</span>
+                                <h4>Web Development Trainee (Virtual)</h4>
+                                <p class="company">Internshala Trainings</p>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Mastered HTML, CSS, JavaScript, PHP, React.js, DBMS, and AI-enhanced web workflows through an 8-week intensive program.</li>
+                                <li>Developed dynamic, responsive user interfaces leveraging React component structure and custom CSS styling rules.</li>
+                                <li>Engineered a full-featured web capstone project applying modern database architecture, security constraints, and UI guidelines.</li>
+                            </ul>
+                        </div>
+
+                        <h3 class="col-title" style="margin-top: 2rem;">Leadership & Activities</h3>
+                        <div class="exp-card">
+                            <div class="exp-header">
+                                <span class="exp-duration">Academic Roles</span>
+                                <h4>Sports Team Captain & Club Coordinator</h4>
+                                <p class="company">CBIT Student Activities</p>
+                            </div>
+                            <ul class="exp-details">
+                                <li>Led a 15-member sports team, organizing school events and increasing sports participation by 30% through strict training and timeline adherence.</li>
+                                <li>Coordinated student-club projects and local community engagements, boosting overall student participation by 20%.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Right: Certifications & Achievements -->
+                    <div class="cert-column">
+                        <h3 class="col-title">Credentials & Badges</h3>
+                        <div class="badges-grid">
+                            
+                            <!-- Cert 1 -->
+                            <div class="cert-badge-card">
+                                <div class="badge-glow glow-salesforce"></div>
+                                <div class="badge-icon-wrap">
+                                    <!-- Simple Cloud SVG representing Salesforce -->
+                                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                                </div>
+                                <div class="badge-meta">
+                                    <strong>Agentforce Specialist</strong>
+                                    <span>Salesforce &bull; 2026</span>
+                                </div>
+                            </div>
+
+                            <!-- Cert 2 -->
+                            <div class="cert-badge-card">
+                                <div class="badge-glow glow-microsoft"></div>
+                                <div class="badge-icon-wrap">
+                                    <!-- Window Grid SVG representing Microsoft -->
+                                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                                </div>
+                                <div class="badge-meta">
+                                    <strong>Generative AI Concepts</strong>
+                                    <span>Microsoft &bull; 2025</span>
+                                </div>
+                            </div>
+
+                            <!-- Cert 3 -->
+                            <div class="cert-badge-card">
+                                <div class="badge-glow glow-oracle"></div>
+                                <div class="badge-icon-wrap">
+                                    <!-- Shield SVG representing Oracle Associate -->
+                                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                                </div>
+                                <div class="badge-meta">
+                                    <strong>AI Foundations Associate</strong>
+                                    <span>Oracle &bull; 2024</span>
+                                </div>
+                            </div>
+
+                            <!-- Cert 4 -->
+                            <div class="cert-badge-card">
+                                <div class="badge-glow glow-internshala"></div>
+                                <div class="badge-icon-wrap">
+                                    <!-- Book/Certificate SVG -->
+                                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                                </div>
+                                <div class="badge-meta">
+                                    <strong>Front-End Web Development</strong>
+                                    <span>Internshala &bull; 2024</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <h3 class="col-title" style="margin-top: 2rem;">Honors & Achievements</h3>
+                        <div class="achievement-card">
+                            <div class="achievement-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                            </div>
+                            <div class="achievement-content">
+                                <h4>HackWithHyderabad Hackathon</h4>
+                                <p>Secured a <strong>Top-10 position</strong> among 50 participating teams by designing and pitching an innovative prototype application matching community needs.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-card" style="margin-top: 1rem;">
+                            <div class="achievement-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                            </div>
+                            <div class="achievement-content">
+                                <h4>LeetCode Problem Solver</h4>
+                                <p>Solved <strong>150+ Data Structures & Algorithms problems</strong> on LeetCode, validating robust analytical thinking and object-oriented paradigms.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="subtitle">Get in Touch</span>
+                    <h2 class="title">Contact Console</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <!-- Contact Details / Info card -->
+                    <div class="contact-info-card">
+                        <div class="info-card-glow"></div>
+                        <h3>Let's Collaborate!</h3>
+                        <p>I am seeking internship and entry-level opportunities in AI engineering, data analytics, and full-stack software development. Feel free to shoot me an email or fill out the console terminal.</p>
+                        
+                        <div class="contact-methods">
+                            <a href="mailto:psriharini61@gmail.com" class="method-item">
+                                <div class="method-icon">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Direct Email</span>
+                                    <strong>psriharini61@gmail.com</strong>
+                                </div>
+                            </a>
+                            <div class="method-item">
+                                <div class="method-icon">
+                                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="method-details">
+                                    <span>Location</span>
+                                    <strong>Hyderabad, India</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Glassmorphic -->
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="form-name" class="form-label">Full Name</label>
+                                <input type="text" id="form-name" class="form-input" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email" class="form-label">Email Address</label>
+                                <input type="email" id="form-email" class="form-input" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group" style="margin-top: 1.5rem;">
+                            <label for="form-subject" class="form-label">Subject</label>
+                            <input type="text" id="form-subject" class="form-input" required placeholder="Opportunity / Collaboration Inquiry">
+                        </div>
+                        <div class="form-group" style="margin-top: 1.5rem;">
+                            <label for="form-message" class="form-label">Message</label>
+                            <textarea id="form-message" class="form-input" required placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 2rem;" id="form-submit">
+                            Send Transmission
+                        </button>
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Page Footer -->
+    <footer>
+        <div class="footer-container">
+            <p class="footer-copy">&copy; 2026 Sriharini Peddagolla. Designed for high performance.</p>
+            <div class="footer-links">
+                <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://leetcode.com" target="_blank" rel="noopener">LeetCode</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/demos.js"></script>
+</body>
+</html>
