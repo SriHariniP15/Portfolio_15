@@ -68,7 +68,7 @@ function initParticles() {
         draw() {
             ctx.beginPath();
             ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(0, 242, 254, ${this.alpha})`;
+            ctx.fillStyle = `rgba(56, 189, 248, ${this.alpha * 0.65})`;
             ctx.fill();
         }
     }
@@ -98,11 +98,11 @@ function initParticles() {
                 const dist = Math.sqrt(dx * dx + dy * dy);
                 
                 if (dist < connectionDistance) {
-                    const alpha = (1 - (dist / connectionDistance)) * 0.12;
+                    const alpha = (1 - (dist / connectionDistance)) * 0.08;
                     ctx.beginPath();
                     ctx.moveTo(particles[i].x, particles[i].y);
                     ctx.lineTo(particles[j].x, particles[j].y);
-                    ctx.strokeStyle = `rgba(168, 85, 247, ${alpha})`;
+                    ctx.strokeStyle = `rgba(129, 140, 248, ${alpha})`;
                     ctx.lineWidth = 1;
                     ctx.stroke();
                 }
@@ -205,21 +205,31 @@ function initMobileMenu() {
 function initScrollReveal() {
     const revealElements = document.querySelectorAll('.scroll-reveal');
     if (revealElements.length === 0) return;
-    
+
+    const revealInView = () => {
+        revealElements.forEach(el => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.95 && rect.bottom > 0) {
+                el.classList.add('revealed');
+            }
+        });
+    };
+
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.classList.add('revealed');
-                // Optional: Stop observing after elements are revealed
                 observer.unobserve(entry.target);
             }
         });
     }, {
-        threshold: 0.12,
-        rootMargin: '0px 0px -50px 0px'
+        threshold: 0.02,
+        rootMargin: '0px 0px -20px 0px'
     });
-    
+
     revealElements.forEach(el => observer.observe(el));
+    revealInView();
+    window.addEventListener('hashchange', () => setTimeout(revealInView, 50));
 }
 
 /* ==========================================================================
@@ -247,20 +257,20 @@ function initContactForm() {
             return;
         }
         
-        // Show transmission loading state
+        // Show sending state
         submitBtn.disabled = true;
         const originalBtnText = submitBtn.textContent;
-        submitBtn.textContent = 'Transmitting Message...';
+        submitBtn.textContent = 'Sending...';
         formStatus.className = 'form-status';
         formStatus.textContent = '';
         
-        // Simulated network transmission
+        // Simulated network submission
         setTimeout(() => {
             submitBtn.disabled = false;
             submitBtn.textContent = originalBtnText;
             
             formStatus.className = 'form-status success';
-            formStatus.textContent = `Transmission verified! Thank you, ${name}. I will get back to you shortly.`;
+            formStatus.textContent = `Message sent! Thank you, ${name}. I'll get back to you shortly.`;
             
             // Reset fields
             contactForm.reset();
@@ -275,7 +285,7 @@ function initContactForm() {
                 }, 500);
             }, 5000);
             
-        }, 1800);
+        }, 1200);
     });
 }
 
@@ -287,15 +297,13 @@ function initActiveNavLinks() {
     const navLinks = document.querySelectorAll('.nav-link');
     
     if (sections.length === 0 || navLinks.length === 0) return;
-    
-    window.addEventListener('scroll', () => {
-        let currentSection = '';
+
+    const updateActive = () => {
+        let currentSection = 'hero';
         
         sections.forEach(section => {
             const sectionTop = section.offsetTop;
-            const sectionHeight = section.clientHeight;
-            // Subtract offset to handle sticky navbar height
-            if (window.scrollY >= (sectionTop - 120)) {
+            if (window.scrollY >= (sectionTop - 140)) {
                 currentSection = section.getAttribute('id');
             }
         });
@@ -306,5 +314,9 @@ function initActiveNavLinks() {
                 link.classList.add('active');
             }
         });
-    });
+    };
+
+    window.addEventListener('scroll', updateActive);
+    window.addEventListener('hashchange', () => setTimeout(updateActive, 60));
+    updateActive();
 }

@@ -85,35 +85,30 @@ function initFactVerifierDemo() {
         clearConsole(consoleId);
         document.getElementById(visualId).innerHTML = '';
         
-        writeConsole(consoleId, `Initialising Fact Verification Pipeline for Target URL: ${url}`, 'info');
+        writeConsole(consoleId, `Initialising 3-Stage Fact Verification Pipeline for Target URL: ${url}`, 'info');
         
-        // Timeout timeline to simulate loading stages
+        // Timeout timeline to simulate 3-stage pipeline from resume
         setTimeout(() => {
-            writeConsole(consoleId, "Stage 1/4: Downloading YouTube audio stream descriptor metadata...", 'info');
-        }, 600);
-        
-        setTimeout(() => {
-            writeConsole(consoleId, "Stage 2/4: Running OpenAI Whisper-medium speech-to-text translation engine...", 'info');
-            writeConsole(consoleId, ">> Transcription: Completed. Character Count: 14,821 characters extracted.", 'success');
-        }, 1500);
+            writeConsole(consoleId, "Stage 1/3: Extracting YouTube video transcript and segment metadata...", 'info');
+            writeConsole(consoleId, ">> Transcript Extraction: Completed. 14,821 characters extracted.", 'success');
+        }, 800);
         
         setTimeout(() => {
-            writeConsole(consoleId, "Stage 3/4: Parsing text blocks for active claims. Running NLP POS-tagger & chunker...", 'info');
+            writeConsole(consoleId, "Stage 2/3: Running NLP claim identification across transcript segments...", 'info');
             writeConsole(consoleId, ">> Found 3 major checkable assertions.", 'warning');
-        }, 2400);
+        }, 2000);
 
         setTimeout(() => {
-            writeConsole(consoleId, "Stage 4/4: Connecting to Google Fact Check Explorer and local knowledge base...", 'info');
-            writeConsole(consoleId, ">> Running Gemini 1.5 Pro evaluation on claims discrepancy metrics...", 'info');
-        }, 3300);
+            writeConsole(consoleId, "Stage 3/3: Validating claims with Gemini AI & Google Fact Check API...", 'info');
+        }, 3100);
 
         setTimeout(() => {
-            writeConsole(consoleId, "Pipeline Completed Successfully. Manual effort saved: 86%. Rendering analysis dashboard.", 'success');
+            writeConsole(consoleId, "Pipeline Completed Successfully. Manual verification effort reduced by >80%. Rendering report.", 'success');
             runBtn.disabled = false;
             
             // Render claim report cards in output visual area
             renderFactReport(url);
-        }, 4500);
+        }, 4300);
     });
     
     function renderFactReport(url) {
@@ -208,7 +203,7 @@ function initSevaSetuDemo() {
         clearConsole(consoleId);
         document.getElementById(visualId).innerHTML = '';
         
-        writeConsole(consoleId, "Recieved citizen grievance ticket. Initializing Gemini classification nodes...", "info");
+        writeConsole(consoleId, "Received citizen grievance ticket. Initializing Gemini classification nodes...", "info");
         
         // Stagger logs
         setTimeout(() => {
